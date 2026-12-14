@@ -1,3 +1,8 @@
 git branch - look current branch
 git branch (name) - create new branch
 git checkout (name of branch) - change current brange to (name of branch)'s branch
+
+git push origin (name of current side-branch) - pull changes from side-branch to main-brange
+git pull - update your current branch
+
+update
