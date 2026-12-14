@@ -17,3 +17,5 @@ git push origin 'file.name' - send changes to main repositories
 
 git checkout . - return to 0 changes (or you didnt change anything)
 git rm - remove file (for example: git rm 'file.name)
+
+git merge main - update branch from main
