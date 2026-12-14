@@ -4,7 +4,6 @@ git branch - look current branch
 git branch (name) - create new branch
 git checkout (name of branch) - change current brange to (name of branch)'s branch
 
-git push origin (name of current side-branch) - pull changes from side-branch to main-brange
 git pull - update your current branch
 
 git status - check current status
@@ -13,7 +12,8 @@ git add .(all)/'file.name'(target change) - accept all changes or only file
 git commit (-m - changes right here) - do save of changes
 clear - clear all console info
 git log - check logs
-git push origin 'file.name' - send changes to main repositories
+
+git push origin 'file.name' - push changes from side-branch to main-brange
 
 git checkout . - return to 0 changes (or you didnt change anything)
 git rm - remove file (for example: git rm 'file.name)
