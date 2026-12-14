@@ -2,7 +2,7 @@ My name is Timur!
 Zdarova!
 Novaya stroka - uje net
 
-Repear git path: 
+Repeat git path: 
 git clone ssh code
 ls, pwd, cd, cat
 
