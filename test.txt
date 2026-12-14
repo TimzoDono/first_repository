@@ -1,9 +1,0 @@
-My name is Timur!
-Zdarova!
-Novaya stroka - uje net
-
-Repeat git path: 
-git clone ssh code
-ls, pwd, cd, cat
-
-git status, git add, git diff, git commit (-m - changes right here), clear, git log, git push

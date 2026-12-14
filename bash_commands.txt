@@ -1,0 +1,20 @@
+My name is Timur!
+Zdarova!
+Novaya stroka - uje net
+
+Repeat git commands: 
+ls - check current file in folder without info
+ll - check current file in folder with info
+pwd - check current folder
+cd - go to folder.name
+cat file.name - open file in console with no changes
+vi file.name - open file and do changes
+
+In file:
+type i - do insert
+escape - go out of insert
+
+type :wq - write(save) and quit
+
+
+git status, git add, git diff, git commit (-m - changes right here), clear, git log, git push
