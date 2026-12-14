@@ -11,9 +11,12 @@ git diff - look at difference between last and current status
 git add .(all)/'file.name'(target change) - accept all changes or only file
 git commit (-m - changes right here) - do save of changes
 clear - clear all console info
+
 git log - check logs
 
-git push origin 'file.name' - push changes from side-branch to main-brange
+git push origin (name of file of current side-branch) - send changes to main repositories
 
 git checkout . - return to 0 changes (or you didnt change anything)
 git rm - remove file (for example: git rm 'file.name)
+
+git merge main - update branch from main
